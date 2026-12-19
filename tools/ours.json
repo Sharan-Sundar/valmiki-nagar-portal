@@ -1,0 +1,211 @@
+{
+  "note": "Our own additions, kept apart from the OpenStreetMap export so a redraw keeps them. Way ids and coordinates are OpenStreetMap's.",
+  "streets": [
+    {
+      "id": "s1",
+      "name": "1st Seaward Road",
+      "short": "1st Seaward",
+      "label_at": 0.8,
+      "parts": [
+        {
+          "way": "27442366",
+          "from": [
+            12.98256,
+            80.26524
+          ],
+          "to": [
+            12.98273,
+            80.26188
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "2nd Seaward Road",
+      "short": "2nd Seaward",
+      "label_at": 0.74,
+      "parts": [
+        {
+          "way": "30281079"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "3rd Seaward Road",
+      "short": "3rd Seaward",
+      "label_at": 0.72,
+      "parts": [
+        {
+          "way": "30336405"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "name": "4th Seaward Road",
+      "short": "4th Seaward",
+      "label_at": 0.68,
+      "parts": [
+        {
+          "way": "30281228"
+        }
+      ]
+    },
+    {
+      "id": "ext",
+      "name": "RR Avenue extension",
+      "short": "RR Avenue",
+      "label_at": 0.5,
+      "group": "s4",
+      "parts": [
+        {
+          "way": "27442372"
+        }
+      ]
+    },
+    {
+      "id": "bk",
+      "name": "Balakrishnan Road",
+      "short": "Balakrishnan Rd",
+      "label_at": 0.24,
+      "parts": [
+        {
+          "way": "27442371"
+        },
+        {
+          "way": "1188788815",
+          "from": [
+            12.98047,
+            80.26368
+          ],
+          "to": [
+            12.97913,
+            80.26359
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rg",
+      "name": "Rajagopalan Street",
+      "short": "Rajagopalan St",
+      "label_at": 0.62,
+      "parts": [
+        {
+          "way": "29047585"
+        }
+      ]
+    },
+    {
+      "id": "rg2",
+      "name": "",
+      "short": "",
+      "group": "rg",
+      "parts": [
+        {
+          "way": "993587961"
+        }
+      ]
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "bapalal",
+      "name": "Bapalal Bhavan",
+      "kind": "Building",
+      "at": [
+        12.98293,
+        80.26346
+      ]
+    },
+    {
+      "id": "metrowater",
+      "name": "Metrowater",
+      "kind": "Water works",
+      "at": [
+        12.9832,
+        80.26326
+      ]
+    },
+    {
+      "id": "watertank",
+      "name": "Water tank",
+      "kind": "Water works",
+      "at": [
+        12.98349,
+        80.26382
+      ]
+    },
+    {
+      "id": "balarama",
+      "name": "Sri Krishna Balarama Temple",
+      "kind": "Temple",
+      "at": [
+        12.98178,
+        80.2672
+      ]
+    },
+    {
+      "id": "vembaliamman",
+      "name": "Vembaliamman Koil",
+      "kind": "Temple",
+      "at": [
+        12.9834,
+        80.26795
+      ]
+    },
+    {
+      "id": "school",
+      "name": "Thiruvanmiyur Corporation School",
+      "kind": "School",
+      "at": [
+        12.9818,
+        80.261
+      ]
+    },
+    {
+      "id": "police",
+      "name": "Police building",
+      "kind": "Name to be checked",
+      "at": [
+        12.98459,
+        80.26113
+      ]
+    },
+    {
+      "id": "beach",
+      "name": "Valmiki Nagar Beach",
+      "kind": "Beach",
+      "at": [
+        12.9804,
+        80.26765
+      ]
+    }
+  ],
+  "rename": {
+    "Sea View Aparments": "Sea View Apartments",
+    "Rajagopalan Road": "Rajagopalan Street"
+  },
+  "not_apartments": [
+    "Metrowater",
+    "Thiruvanmiyur Kuppam",
+    "Bapalal Bhavan",
+    "Valmiki Nagar"
+  ],
+  "starter_places": {
+    "shop": [
+      "Singapore Shoppe",
+      "new stylo saloon",
+      "friends snacks",
+      "Magheshwari Oil Store",
+      "Lingeshwar Gift & Stationary Shop"
+    ],
+    "health": [
+      "Vethathiri Maharishi Siddha Clinic",
+      "Sri Sai Homoeo Clinic",
+      "Tharu Clinic"
+    ]
+  }
+}

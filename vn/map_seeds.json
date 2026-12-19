@@ -1,0 +1,402 @@
+[
+ {
+  "id": "osm-bapalal-bhavan",
+  "doc": {
+   "type": "landmark",
+   "name": "Bapalal Bhavan",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.98293,
+    80.26346
+   ],
+   "see": "everyone",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-metrowater",
+  "doc": {
+   "type": "landmark",
+   "name": "Metrowater",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.9832,
+    80.26326
+   ],
+   "see": "everyone",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-water-tank",
+  "doc": {
+   "type": "landmark",
+   "name": "Water tank",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.98349,
+    80.26382
+   ],
+   "see": "everyone",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-sri-krishna-balarama-temple",
+  "doc": {
+   "type": "landmark",
+   "name": "Sri Krishna Balarama Temple",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.98178,
+    80.2672
+   ],
+   "see": "everyone",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-vembaliamman-koil",
+  "doc": {
+   "type": "landmark",
+   "name": "Vembaliamman Koil",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.9834,
+    80.26795
+   ],
+   "see": "everyone",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-thiruvanmiyur-corporation-school",
+  "doc": {
+   "type": "landmark",
+   "name": "Thiruvanmiyur Corporation School",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.9818,
+    80.261
+   ],
+   "see": "everyone",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-police-building",
+  "doc": {
+   "type": "landmark",
+   "name": "Police building",
+   "note": "The map file gives no name for this police building. Please check it.",
+   "geom": "point",
+   "at": [
+    12.98459,
+    80.26113
+   ],
+   "see": "everyone",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-valmiki-nagar-beach",
+  "doc": {
+   "type": "landmark",
+   "name": "Valmiki Nagar Beach",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.9804,
+    80.26765
+   ],
+   "see": "everyone",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-singapore-shoppe",
+  "doc": {
+   "type": "shop",
+   "name": "Singapore Shoppe",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.982849,
+    80.26188
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-vethathiri-maharishi-siddha-clinic",
+  "doc": {
+   "type": "health",
+   "name": "Vethathiri Maharishi Siddha Clinic",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.981589,
+    80.264321
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-sri-sai-homoeo-clinic",
+  "doc": {
+   "type": "health",
+   "name": "Sri Sai Homoeo Clinic",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.982038,
+    80.261741
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-tharu-clinic",
+  "doc": {
+   "type": "health",
+   "name": "Tharu Clinic",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.981277,
+    80.263873
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-new-stylo-saloon",
+  "doc": {
+   "type": "shop",
+   "name": "new stylo saloon",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.984542,
+    80.261441
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-friends-snacks",
+  "doc": {
+   "type": "shop",
+   "name": "friends snacks",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.984537,
+    80.26165
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-magheshwari-oil-store",
+  "doc": {
+   "type": "shop",
+   "name": "Magheshwari Oil Store",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.984567,
+    80.261744
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-lingeshwar-gift-stationary-shop",
+  "doc": {
+   "type": "shop",
+   "name": "Lingeshwar Gift & Stationary Shop",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.984915,
+    80.261452
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-andoor-cottage",
+  "doc": {
+   "type": "apartment",
+   "name": "Andoor Cottage",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.979001,
+    80.266739
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-ceebros",
+  "doc": {
+   "type": "apartment",
+   "name": "Ceebros",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.978252,
+    80.266489
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-century-anchorage",
+  "doc": {
+   "type": "apartment",
+   "name": "Century Anchorage",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.979349,
+    80.264288
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-coral-samudra",
+  "doc": {
+   "type": "apartment",
+   "name": "Coral Samudra",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.981589,
+    80.264785
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-laxmima-apartments",
+  "doc": {
+   "type": "apartment",
+   "name": "Laxmima Apartments",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.979191,
+    80.264713
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-premier-grihalakshmi",
+  "doc": {
+   "type": "apartment",
+   "name": "Premier Grihalakshmi",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.979495,
+    80.263844
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-sea-view-apartments",
+  "doc": {
+   "type": "apartment",
+   "name": "Sea View Apartments",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.982643,
+    80.26579
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-sri-aditya-apartments",
+  "doc": {
+   "type": "apartment",
+   "name": "Sri Aditya Apartments",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.979161,
+    80.266092
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ },
+ {
+  "id": "osm-waves-apartment",
+  "doc": {
+   "type": "apartment",
+   "name": "Waves Apartment",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.981019,
+    80.266399
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap"
+  }
+ }
+]

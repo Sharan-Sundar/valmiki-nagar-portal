@@ -1,0 +1,285 @@
+{
+ "note": "Contacts and guides shown on the site. Edit this file and reload the page. Review every contact before launch.",
+ "area_homes": 1800,
+ "area_homes_note": "Approximate number of family units, from the community meeting presentation of 22 November 2026.",
+ "contacts": {
+  "police": {
+   "name": "Police",
+   "numbers": "100 or 112",
+   "note": "Emergencies",
+   "urgent": true
+  },
+  "gcc": {
+   "name": "Chennai Corporation",
+   "numbers": "1913",
+   "note": "Open all day and night. WhatsApp 94450 61913",
+   "urgent": true
+  },
+  "water": {
+   "name": "Water and sewage (Metrowater)",
+   "numbers": "044-4567 4567",
+   "note": "",
+   "urgent": true
+  },
+  "power": {
+   "name": "Electricity (TNPDCL)",
+   "numbers": "94987 94987",
+   "note": "",
+   "urgent": true
+  },
+  "forest": {
+   "name": "Forest Department wildlife rescue",
+   "numbers": "044-2220 0335",
+   "note": "",
+   "urgent": false
+  },
+  "cm": {
+   "name": "Chief Minister's Helpline",
+   "numbers": "1100",
+   "note": "7 am to 10 pm",
+   "urgent": false
+  },
+  "councillor": {
+   "name": "Ward councillor",
+   "numbers": "To be added",
+   "note": "",
+   "urgent": false
+  },
+  "engineer": {
+   "name": "Corporation local engineer",
+   "numbers": "To be added",
+   "note": "",
+   "urgent": false
+  },
+  "station": {
+   "name": "Local police station",
+   "numbers": "To be added",
+   "note": "",
+   "urgent": false
+  }
+ },
+ "categories": [
+  {
+   "id": "garbage",
+   "name": "Garbage and cleanliness",
+   "contact": "gcc",
+   "urgent": false,
+   "guide": [
+    {
+     "title": "Call Chennai Corporation",
+     "text": "1913, open all day and night."
+    },
+    {
+     "title": "Or send a WhatsApp message",
+     "text": "94450 61913"
+    },
+    {
+     "title": "Note the complaint number",
+     "text": "Keep it for following up."
+    }
+   ]
+  },
+  {
+   "id": "roads",
+   "name": "Roads and drains",
+   "contact": "gcc",
+   "urgent": false,
+   "guide": [
+    {
+     "title": "Call Chennai Corporation",
+     "text": "1913, open all day and night."
+    },
+    {
+     "title": "Or send a WhatsApp message",
+     "text": "94450 61913"
+    },
+    {
+     "title": "Say exactly where it is",
+     "text": "Give the street name and a landmark nearby. A photo helps."
+    },
+    {
+     "title": "Note the complaint number",
+     "text": "Keep it for following up."
+    }
+   ]
+  },
+  {
+   "id": "lights",
+   "name": "Streetlights, trees, parks",
+   "contact": "gcc",
+   "urgent": false,
+   "guide": [
+    {
+     "title": "Call Chennai Corporation",
+     "text": "1913, open all day and night."
+    },
+    {
+     "title": "Or send a WhatsApp message",
+     "text": "94450 61913"
+    },
+    {
+     "title": "Say which pole or tree",
+     "text": "Give the pole number if you can see one, or a landmark nearby."
+    },
+    {
+     "title": "Note the complaint number",
+     "text": "Keep it for following up."
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "name": "Water and sewage",
+   "contact": "water",
+   "urgent": true,
+   "guide": [
+    {
+     "title": "Call Metrowater",
+     "text": "044-4567 4567"
+    },
+    {
+     "title": "Say exactly where it is",
+     "text": "Give the street name and a landmark nearby."
+    },
+    {
+     "title": "Note the complaint number",
+     "text": "Keep it for following up."
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "name": "Electricity",
+   "contact": "power",
+   "urgent": true,
+   "guide": [
+    {
+     "title": "Stay away from loose or fallen wires",
+     "text": ""
+    },
+    {
+     "title": "Call TNPDCL",
+     "text": "94987 94987"
+    },
+    {
+     "title": "Keep your service connection number ready",
+     "text": "It is printed on your electricity bill or card."
+    },
+    {
+     "title": "Note the complaint number",
+     "text": "Keep it for following up."
+    }
+   ]
+  },
+  {
+   "id": "strays",
+   "name": "Mosquitoes, stray animals",
+   "contact": "gcc",
+   "urgent": false,
+   "guide": [
+    {
+     "title": "Call Chennai Corporation",
+     "text": "1913, open all day and night."
+    },
+    {
+     "title": "Or send a WhatsApp message",
+     "text": "94450 61913"
+    },
+    {
+     "title": "Note the complaint number",
+     "text": "Keep it for following up."
+    }
+   ]
+  },
+  {
+   "id": "encroach",
+   "name": "Encroachment, construction",
+   "contact": "gcc",
+   "urgent": false,
+   "private": true,
+   "guide": [
+    {
+     "title": "Call Chennai Corporation",
+     "text": "1913, open all day and night."
+    },
+    {
+     "title": "Or send a WhatsApp message",
+     "text": "94450 61913"
+    },
+    {
+     "title": "Write down what you saw",
+     "text": "Where, since when, and a photo taken from a public place."
+    },
+    {
+     "title": "Note the complaint number",
+     "text": "Keep it for following up."
+    }
+   ]
+  },
+  {
+   "id": "safety",
+   "name": "Safety and nuisance",
+   "contact": "police",
+   "urgent": true,
+   "private": true,
+   "guide": [
+    {
+     "title": "In an emergency call the police",
+     "text": "100 or 112"
+    },
+    {
+     "title": "For repeated trouble, contact the local police station",
+     "text": "The station number will be added here."
+    },
+    {
+     "title": "Do not confront anyone",
+     "text": "Write down the date, time and place."
+    }
+   ]
+  },
+  {
+   "id": "wildlife",
+   "name": "Wildlife",
+   "contact": "forest",
+   "urgent": false,
+   "guide": [
+    {
+     "title": "Keep a distance",
+     "text": "Do not handle or feed the animal. Keep pets away."
+    },
+    {
+     "title": "Call Forest Department wildlife rescue",
+     "text": "044-2220 0335"
+    },
+    {
+     "title": "Tell the Nature Group",
+     "text": "Log it below so the volunteer knows."
+    }
+   ]
+  },
+  {
+   "id": "beach",
+   "name": "Beach and coast",
+   "contact": "gcc",
+   "urgent": false,
+   "guide": [
+    {
+     "title": "Call Chennai Corporation",
+     "text": "1913, open all day and night."
+    },
+    {
+     "title": "Or send a WhatsApp message",
+     "text": "94450 61913"
+    },
+    {
+     "title": "For turtles or other wildlife, call the Forest Department",
+     "text": "044-2220 0335"
+    },
+    {
+     "title": "Note the complaint number",
+     "text": "Keep it for following up."
+    }
+   ]
+  }
+ ]
+}

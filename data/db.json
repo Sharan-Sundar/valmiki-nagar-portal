@@ -1,0 +1,2017 @@
+{
+ "version": 4,
+ "sessions": {
+  "nlj0RX5MPxE1aBsL1pAEqmxDbs0EQD8i": {
+   "person": "p-priya",
+   "phone": "0000000001"
+  }
+ },
+ "gone": {
+  "p-gone": 142
+ },
+ "next": 1000,
+ "member_no": 128,
+ "streets": [
+  {
+   "id": "s1",
+   "name": "1st Seaward Road",
+   "houses": null,
+   "counted": false,
+   "apartments": [
+    {
+     "name": "Sample Apartments A",
+     "flats": null
+    },
+    {
+     "name": "Sample Apartments B",
+     "flats": null
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "name": "2nd Seaward Road",
+   "houses": null,
+   "counted": false,
+   "apartments": [
+    {
+     "name": "Sample Apartments C",
+     "flats": 10
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "name": "3rd Seaward Road",
+   "houses": 20,
+   "counted": true,
+   "apartments": [
+    {
+     "name": "Sample Apartments D",
+     "flats": 12
+    },
+    {
+     "name": "Sample Apartments E",
+     "flats": 8
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "name": "4th Seaward Road",
+   "houses": null,
+   "counted": false,
+   "apartments": [
+    {
+     "name": "Sample Apartments F",
+     "flats": null
+    }
+   ]
+  },
+  {
+   "id": "bk",
+   "name": "Balakrishnan Road",
+   "houses": null,
+   "counted": false,
+   "apartments": []
+  },
+  {
+   "id": "rg",
+   "name": "Rajagopalan Street",
+   "houses": 4,
+   "counted": true,
+   "apartments": [
+    {
+     "name": "Sample Apartments G",
+     "flats": 6
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "nature",
+   "name": "Nature Group",
+   "about": "Trees, birds, animals and the beach's turtle season."
+  },
+  {
+   "id": "garden",
+   "name": "Gardening Group",
+   "about": "Seed sharing, terrace gardens and street planting."
+  },
+  {
+   "id": "beach",
+   "name": "Beach Cleaning",
+   "about": "Weekend clean-ups on Valmiki Nagar beach."
+  },
+  {
+   "id": "plastic",
+   "name": "Punch the Plastic",
+   "about": "Cutting down single-use plastic at home and in shops."
+  }
+ ],
+ "people": {
+  "p-priya": {
+   "id": "p-priya",
+   "no": 101,
+   "name": "Priya",
+   "phone": "0000000001",
+   "street": "s3",
+   "home_kind": "flat",
+   "apartment": "Sample Apartments D",
+   "door": "3",
+   "tenure": "owner",
+   "referrer": "",
+   "status": "active",
+   "admin": true,
+   "street_vol": [],
+   "group_vol": [],
+   "groups": [],
+   "show_number": false,
+   "whatsapp": true,
+   "in_whatsapp": true,
+   "vouched": [],
+   "joined": 1790914492.664248,
+   "persona": true
+  },
+  "p-arun": {
+   "id": "p-arun",
+   "no": 102,
+   "name": "Arun",
+   "phone": "0000000002",
+   "street": "s3",
+   "home_kind": "house",
+   "apartment": "",
+   "door": "8",
+   "tenure": "",
+   "referrer": "",
+   "status": "active",
+   "admin": false,
+   "street_vol": [
+    "s3"
+   ],
+   "group_vol": [],
+   "groups": [],
+   "show_number": true,
+   "whatsapp": true,
+   "in_whatsapp": true,
+   "vouched": [],
+   "joined": 1791000892.664248,
+   "persona": true
+  },
+  "p-meena": {
+   "id": "p-meena",
+   "no": 103,
+   "name": "Meena",
+   "phone": "0000000003",
+   "street": "s2",
+   "home_kind": "flat",
+   "apartment": "Sample Apartments C",
+   "door": "2",
+   "tenure": "",
+   "referrer": "",
+   "status": "active",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [
+    "nature"
+   ],
+   "groups": [
+    "nature"
+   ],
+   "show_number": true,
+   "whatsapp": false,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1791087292.664248,
+   "persona": true
+  },
+  "p-karthik": {
+   "id": "p-karthik",
+   "no": 104,
+   "name": "Karthik",
+   "phone": "0000000004",
+   "street": "s3",
+   "home_kind": "flat",
+   "apartment": "Sample Apartments E",
+   "door": "5",
+   "tenure": "tenant",
+   "referrer": "",
+   "status": "active",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [],
+   "groups": [
+    "beach"
+   ],
+   "show_number": false,
+   "whatsapp": false,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1791173692.664248,
+   "persona": true
+  },
+  "p-divya": {
+   "id": "p-divya",
+   "no": 105,
+   "name": "Divya",
+   "phone": "0000000005",
+   "street": "s4",
+   "home_kind": "flat",
+   "apartment": "Sample Apartments F",
+   "door": "1",
+   "tenure": "",
+   "referrer": "Arun",
+   "status": "pending",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [],
+   "groups": [],
+   "show_number": false,
+   "whatsapp": true,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1795994092.664248,
+   "persona": true
+  },
+  "p-suresh": {
+   "id": "p-suresh",
+   "no": 106,
+   "name": "Suresh",
+   "phone": "0000000006",
+   "street": "s3",
+   "home_kind": "house",
+   "apartment": "",
+   "door": "14",
+   "tenure": "",
+   "referrer": "",
+   "status": "invited",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [],
+   "groups": [],
+   "show_number": false,
+   "whatsapp": false,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1791346492.664248,
+   "persona": true,
+   "added_by": "p-arun"
+  },
+  "p-lakshmi": {
+   "id": "p-lakshmi",
+   "no": 107,
+   "name": "Lakshmi",
+   "phone": "0000000007",
+   "street": "s2",
+   "home_kind": "house",
+   "apartment": "",
+   "door": "3",
+   "tenure": "",
+   "referrer": "",
+   "status": "active",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [],
+   "groups": [
+    "nature",
+    "garden"
+   ],
+   "show_number": false,
+   "whatsapp": false,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1791432892.664248,
+   "persona": false
+  },
+  "p-ravi": {
+   "id": "p-ravi",
+   "no": 108,
+   "name": "Raghav",
+   "phone": "0000000008",
+   "street": "s1",
+   "home_kind": "flat",
+   "apartment": "Sample Apartments A",
+   "door": "4",
+   "tenure": "",
+   "referrer": "",
+   "status": "active",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [],
+   "groups": [
+    "garden"
+   ],
+   "show_number": false,
+   "whatsapp": true,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1791519292.664248,
+   "persona": false
+  },
+  "p-anita": {
+   "id": "p-anita",
+   "no": 109,
+   "name": "Anita",
+   "phone": "0000000009",
+   "street": "s1",
+   "home_kind": "flat",
+   "apartment": "Sample Apartments B",
+   "door": "2",
+   "tenure": "",
+   "referrer": "",
+   "status": "active",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [
+    "garden"
+   ],
+   "groups": [],
+   "show_number": false,
+   "whatsapp": false,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1791605692.664248,
+   "persona": false
+  },
+  "p-joseph": {
+   "id": "p-joseph",
+   "no": 110,
+   "name": "Joseph",
+   "phone": "0000000010",
+   "street": "bk",
+   "home_kind": "house",
+   "apartment": "",
+   "door": "21",
+   "tenure": "",
+   "referrer": "",
+   "status": "active",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [
+    "beach"
+   ],
+   "groups": [
+    "beach"
+   ],
+   "show_number": true,
+   "whatsapp": false,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1791692092.664248,
+   "persona": false
+  },
+  "p-fathima": {
+   "id": "p-fathima",
+   "no": 111,
+   "name": "Fathima",
+   "phone": "0000000011",
+   "street": "rg",
+   "home_kind": "flat",
+   "apartment": "Sample Apartments G",
+   "door": "5",
+   "tenure": "",
+   "referrer": "",
+   "status": "active",
+   "admin": false,
+   "street_vol": [
+    "rg"
+   ],
+   "group_vol": [],
+   "groups": [],
+   "show_number": true,
+   "whatsapp": false,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1791778492.664248,
+   "persona": false
+  },
+  "p-vikram": {
+   "id": "p-vikram",
+   "no": 112,
+   "name": "Vikram",
+   "phone": "0000000012",
+   "street": "s4",
+   "home_kind": "flat",
+   "apartment": "Sample Apartments H",
+   "door": "2",
+   "tenure": "",
+   "referrer": "",
+   "status": "active",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [
+    "plastic"
+   ],
+   "groups": [
+    "plastic"
+   ],
+   "show_number": false,
+   "whatsapp": false,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1791864892.664248,
+   "persona": false
+  },
+  "p-sneha": {
+   "id": "p-sneha",
+   "no": 113,
+   "name": "Sneha",
+   "phone": "0000000013",
+   "street": "s2",
+   "home_kind": "flat",
+   "apartment": "Sample Apartments C",
+   "door": "6",
+   "tenure": "",
+   "referrer": "",
+   "status": "active",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [],
+   "groups": [],
+   "show_number": false,
+   "whatsapp": true,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1791951292.664248,
+   "persona": false
+  },
+  "p-mohan": {
+   "id": "p-mohan",
+   "no": 114,
+   "name": "Mohan",
+   "phone": "0000000014",
+   "street": "s4",
+   "home_kind": "",
+   "apartment": "",
+   "door": "",
+   "tenure": "",
+   "referrer": "",
+   "status": "active",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [],
+   "groups": [
+    "beach"
+   ],
+   "show_number": false,
+   "whatsapp": false,
+   "in_whatsapp": true,
+   "vouched": [],
+   "joined": 1792037692.664248,
+   "persona": false
+  },
+  "p-new1": {
+   "id": "p-new1",
+   "no": 115,
+   "name": "Revathi",
+   "phone": "0000000015",
+   "street": "s1",
+   "home_kind": "flat",
+   "apartment": "Sample Apartments A",
+   "door": "9",
+   "tenure": "",
+   "referrer": "",
+   "status": "pending",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [],
+   "groups": [],
+   "show_number": false,
+   "whatsapp": false,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1795940092.664248,
+   "persona": false
+  },
+  "p-new2": {
+   "id": "p-new2",
+   "no": 116,
+   "name": "Imran",
+   "phone": "0000000016",
+   "street": "rg",
+   "home_kind": "house",
+   "apartment": "",
+   "door": "2",
+   "tenure": "",
+   "referrer": "",
+   "status": "pending",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [],
+   "groups": [],
+   "show_number": false,
+   "whatsapp": true,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1795904092.664248,
+   "persona": false
+  },
+  "p-new3": {
+   "id": "p-new3",
+   "no": 117,
+   "name": "Gayathri",
+   "phone": "0000000017",
+   "street": "s3",
+   "home_kind": "flat",
+   "apartment": "Sample Apartments D",
+   "door": "8",
+   "tenure": "",
+   "referrer": "",
+   "status": "pending",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [],
+   "groups": [],
+   "show_number": false,
+   "whatsapp": false,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1795824892.664248,
+   "persona": false
+  },
+  "p-kavitha": {
+   "id": "p-kavitha",
+   "no": 118,
+   "name": "Kavitha",
+   "phone": "0000000018",
+   "street": "s1",
+   "home_kind": "",
+   "apartment": "",
+   "door": "",
+   "tenure": "",
+   "referrer": "",
+   "status": "active",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [],
+   "groups": [],
+   "show_number": false,
+   "whatsapp": false,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1792383292.664248,
+   "persona": false
+  },
+  "p-ramesh": {
+   "id": "p-ramesh",
+   "no": 119,
+   "name": "Ramesh",
+   "phone": "0000000019",
+   "street": "s1",
+   "home_kind": "flat",
+   "apartment": "Sample Apartments A",
+   "door": "",
+   "tenure": "",
+   "referrer": "",
+   "status": "active",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [],
+   "groups": [],
+   "show_number": false,
+   "whatsapp": false,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1792469692.664248,
+   "persona": false
+  },
+  "p-selvi": {
+   "id": "p-selvi",
+   "no": 120,
+   "name": "Selvi",
+   "phone": "0000000020",
+   "street": "s2",
+   "home_kind": "",
+   "apartment": "",
+   "door": "",
+   "tenure": "",
+   "referrer": "",
+   "status": "active",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [],
+   "groups": [],
+   "show_number": false,
+   "whatsapp": false,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1792556092.664248,
+   "persona": false
+  },
+  "p-murali": {
+   "id": "p-murali",
+   "no": 121,
+   "name": "Murali",
+   "phone": "0000000021",
+   "street": "s2",
+   "home_kind": "house",
+   "apartment": "",
+   "door": "",
+   "tenure": "",
+   "referrer": "",
+   "status": "active",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [],
+   "groups": [],
+   "show_number": false,
+   "whatsapp": false,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1792642492.664248,
+   "persona": false
+  },
+  "p-nisha": {
+   "id": "p-nisha",
+   "no": 122,
+   "name": "Nisha",
+   "phone": "0000000022",
+   "street": "s3",
+   "home_kind": "",
+   "apartment": "",
+   "door": "",
+   "tenure": "",
+   "referrer": "",
+   "status": "active",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [],
+   "groups": [],
+   "show_number": false,
+   "whatsapp": false,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1792728892.664248,
+   "persona": false
+  },
+  "p-deepak": {
+   "id": "p-deepak",
+   "no": 123,
+   "name": "Deepak",
+   "phone": "0000000023",
+   "street": "s3",
+   "home_kind": "flat",
+   "apartment": "Sample Apartments D",
+   "door": "",
+   "tenure": "",
+   "referrer": "",
+   "status": "active",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [],
+   "groups": [],
+   "show_number": false,
+   "whatsapp": false,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1792815292.664248,
+   "persona": false
+  },
+  "p-hari": {
+   "id": "p-hari",
+   "no": 124,
+   "name": "Hari",
+   "phone": "0000000024",
+   "street": "s4",
+   "home_kind": "",
+   "apartment": "",
+   "door": "",
+   "tenure": "",
+   "referrer": "",
+   "status": "active",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [],
+   "groups": [],
+   "show_number": false,
+   "whatsapp": false,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1792901692.664248,
+   "persona": false
+  },
+  "p-zainab": {
+   "id": "p-zainab",
+   "no": 125,
+   "name": "Zainab",
+   "phone": "0000000025",
+   "street": "bk",
+   "home_kind": "",
+   "apartment": "",
+   "door": "",
+   "tenure": "",
+   "referrer": "",
+   "status": "active",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [],
+   "groups": [],
+   "show_number": false,
+   "whatsapp": false,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1792988092.664248,
+   "persona": false
+  },
+  "p-peter": {
+   "id": "p-peter",
+   "no": 126,
+   "name": "Peter",
+   "phone": "0000000026",
+   "street": "bk",
+   "home_kind": "",
+   "apartment": "",
+   "door": "",
+   "tenure": "",
+   "referrer": "",
+   "status": "active",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [],
+   "groups": [],
+   "show_number": false,
+   "whatsapp": false,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1793074492.664248,
+   "persona": false
+  },
+  "p-latha": {
+   "id": "p-latha",
+   "no": 127,
+   "name": "Latha",
+   "phone": "0000000027",
+   "street": "rg",
+   "home_kind": "flat",
+   "apartment": "Sample Apartments G",
+   "door": "",
+   "tenure": "",
+   "referrer": "",
+   "status": "active",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [],
+   "groups": [],
+   "show_number": false,
+   "whatsapp": false,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1793160892.664248,
+   "persona": false
+  },
+  "p-vasanthi": {
+   "id": "p-vasanthi",
+   "no": 128,
+   "name": "Vasanthi",
+   "phone": "0000000028",
+   "street": "rg",
+   "home_kind": "",
+   "apartment": "",
+   "door": "",
+   "tenure": "",
+   "referrer": "",
+   "status": "active",
+   "admin": false,
+   "street_vol": [],
+   "group_vol": [],
+   "groups": [],
+   "show_number": false,
+   "whatsapp": false,
+   "in_whatsapp": false,
+   "vouched": [],
+   "joined": 1793247292.664248,
+   "persona": false
+  }
+ },
+ "join_requests": [
+  {
+   "id": "jr1",
+   "group": "nature",
+   "person": "p-sneha",
+   "created": 1795925692.664248
+  }
+ ],
+ "wa": [
+  {
+   "id": "wa1",
+   "person": "p-ravi",
+   "action": "add",
+   "created": 1795994092.664248
+  },
+  {
+   "id": "wa2",
+   "person": "p-sneha",
+   "action": "add",
+   "created": 1795976092.664248
+  },
+  {
+   "id": "wa3",
+   "person": "p-mohan",
+   "action": "remove",
+   "created": 1795940092.664248
+  }
+ ],
+ "issues": [
+  {
+   "id": "i1",
+   "title": "Fallen branch on footpath",
+   "category": "lights",
+   "scope": "local",
+   "street": "s2",
+   "text": "A large branch came down in last night's wind and is blocking the footpath near the corner.",
+   "at": [
+    12.9816,
+    80.26372
+   ],
+   "reporter": "p-meena",
+   "handler": null,
+   "status": "reported",
+   "ref": "",
+   "created": 1796004892.664248,
+   "fixed_at": null,
+   "was_sent": false,
+   "events": [
+    {
+     "at": 1796004892.664248,
+     "by": "p-meena",
+     "what": "reported",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": "i2",
+   "title": "Broken drain cover",
+   "category": "roads",
+   "scope": "local",
+   "street": "s3",
+   "text": "The cover near the middle of the road has cracked and tilts when stepped on.",
+   "at": [
+    12.98087,
+    80.26455
+   ],
+   "reporter": "p-karthik",
+   "handler": null,
+   "status": "reported",
+   "ref": "",
+   "created": 1795925692.664248,
+   "fixed_at": null,
+   "was_sent": false,
+   "events": [
+    {
+     "at": 1795925692.664248,
+     "by": "p-karthik",
+     "what": "reported",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": "i3",
+   "title": "Streetlight not working",
+   "category": "lights",
+   "scope": "local",
+   "street": "s3",
+   "text": "The light near the corner has been off since Thursday evening.",
+   "at": [
+    12.98085,
+    80.263
+   ],
+   "reporter": "p-priya",
+   "handler": "p-arun",
+   "status": "sent",
+   "ref": "SAMPLE-4821",
+   "created": 1795839292.664248,
+   "fixed_at": null,
+   "was_sent": true,
+   "events": [
+    {
+     "at": 1795839292.664248,
+     "by": "p-priya",
+     "what": "reported",
+     "text": ""
+    },
+    {
+     "at": 1795873852.664248,
+     "by": "p-arun",
+     "what": "taken",
+     "text": ""
+    },
+    {
+     "at": 1795899772.664248,
+     "by": "p-arun",
+     "what": "checked",
+     "text": ""
+    },
+    {
+     "at": 1795925692.664248,
+     "by": "p-arun",
+     "what": "sent",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": "i4",
+   "title": "Garbage not cleared",
+   "category": "garbage",
+   "scope": "local",
+   "street": "s3",
+   "text": "The bin has not been emptied for three days.",
+   "at": [
+    12.98083,
+    80.2654
+   ],
+   "reporter": "p-karthik",
+   "handler": "p-arun",
+   "status": "checked",
+   "ref": "",
+   "created": 1795835692.664248,
+   "fixed_at": null,
+   "was_sent": false,
+   "events": [
+    {
+     "at": 1795835692.664248,
+     "by": "p-karthik",
+     "what": "reported",
+     "text": ""
+    },
+    {
+     "at": 1795870972.664248,
+     "by": "p-arun",
+     "what": "taken",
+     "text": ""
+    },
+    {
+     "at": 1795897432.664248,
+     "by": "p-arun",
+     "what": "checked",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": "i5",
+   "title": "Stray dogs near the gate",
+   "category": "strays",
+   "scope": "local",
+   "street": "rg",
+   "text": "A group of dogs gathers near the gate in the evenings.",
+   "at": null,
+   "reporter": "p-fathima",
+   "handler": "p-fathima",
+   "status": "checked",
+   "ref": "",
+   "created": 1795666492.664248,
+   "fixed_at": null,
+   "was_sent": false,
+   "events": [
+    {
+     "at": 1795666492.664248,
+     "by": "p-fathima",
+     "what": "reported",
+     "text": ""
+    },
+    {
+     "at": 1795735612.664248,
+     "by": "p-fathima",
+     "what": "taken",
+     "text": ""
+    },
+    {
+     "at": 1795787452.664248,
+     "by": "p-fathima",
+     "what": "checked",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": "i6",
+   "title": "Water leaking on the road",
+   "category": "water",
+   "scope": "local",
+   "street": "s4",
+   "text": "Water has been seeping from the road since the weekend.",
+   "at": null,
+   "reporter": "p-mohan",
+   "handler": "p-priya",
+   "status": "closed",
+   "ref": "SAMPLE-1177",
+   "created": 1795580092.664248,
+   "fixed_at": 1795925692.664248,
+   "was_sent": true,
+   "events": [
+    {
+     "at": 1795580092.664248,
+     "by": "p-mohan",
+     "what": "reported",
+     "text": ""
+    },
+    {
+     "at": 1795666492.664248,
+     "by": "p-priya",
+     "what": "taken",
+     "text": ""
+    },
+    {
+     "at": 1795731292.664248,
+     "by": "p-priya",
+     "what": "checked",
+     "text": ""
+    },
+    {
+     "at": 1795796092.664248,
+     "by": "p-priya",
+     "what": "sent",
+     "text": ""
+    },
+    {
+     "at": 1795860892.664248,
+     "by": "p-priya",
+     "what": "fixed",
+     "text": ""
+    },
+    {
+     "at": 1797682606.632496,
+     "by": "auto",
+     "what": "closed",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": "i7",
+   "title": "Mosquito fogging needed after rain",
+   "category": "strays",
+   "scope": "area",
+   "street": null,
+   "text": "Water is standing in several places and mosquitoes have increased.",
+   "at": null,
+   "reporter": "p-sneha",
+   "handler": "p-priya",
+   "status": "checked",
+   "ref": "",
+   "created": 1795752892.664248,
+   "fixed_at": null,
+   "was_sent": false,
+   "events": [
+    {
+     "at": 1795752892.664248,
+     "by": "p-sneha",
+     "what": "reported",
+     "text": ""
+    },
+    {
+     "at": 1795804732.664248,
+     "by": "p-priya",
+     "what": "taken",
+     "text": ""
+    },
+    {
+     "at": 1795843612.664248,
+     "by": "p-priya",
+     "what": "checked",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": "i8",
+   "title": "Injured bird near the beach path",
+   "category": "wildlife",
+   "scope": "area",
+   "street": null,
+   "text": "A large bird is sitting near the beach path and is not flying.",
+   "at": [
+    12.9804,
+    80.2673
+   ],
+   "reporter": "p-lakshmi",
+   "handler": "p-meena",
+   "status": "checked",
+   "ref": "",
+   "created": 1795914892.664248,
+   "fixed_at": null,
+   "was_sent": false,
+   "events": [
+    {
+     "at": 1795914892.664248,
+     "by": "p-lakshmi",
+     "what": "reported",
+     "text": ""
+    },
+    {
+     "at": 1795934332.664248,
+     "by": "p-meena",
+     "what": "taken",
+     "text": ""
+    },
+    {
+     "at": 1795948912.664248,
+     "by": "p-meena",
+     "what": "checked",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": "i9",
+   "title": "Loud noise late at night",
+   "category": "safety",
+   "scope": "local",
+   "street": "s1",
+   "text": "Repeated loud noise after midnight on weekends.",
+   "at": null,
+   "reporter": "p-ravi",
+   "handler": "p-priya",
+   "status": "checked",
+   "ref": "",
+   "created": 1795493692.664248,
+   "fixed_at": null,
+   "was_sent": false,
+   "events": [
+    {
+     "at": 1795493692.664248,
+     "by": "p-ravi",
+     "what": "reported",
+     "text": ""
+    },
+    {
+     "at": 1795597372.664248,
+     "by": "p-priya",
+     "what": "taken",
+     "text": ""
+    },
+    {
+     "at": 1795675132.664248,
+     "by": "p-priya",
+     "what": "checked",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": "i10",
+   "title": "Pothole near the junction",
+   "category": "roads",
+   "scope": "local",
+   "street": "bk",
+   "text": "A deep pothole at the junction.",
+   "at": null,
+   "reporter": "p-joseph",
+   "handler": "p-priya",
+   "status": "closed",
+   "ref": "SAMPLE-0931",
+   "created": 1794284092.664248,
+   "fixed_at": 1794975292.664248,
+   "was_sent": true,
+   "events": [
+    {
+     "at": 1794284092.664248,
+     "by": "p-joseph",
+     "what": "reported",
+     "text": ""
+    },
+    {
+     "at": 1794629692.664248,
+     "by": "p-priya",
+     "what": "taken",
+     "text": ""
+    },
+    {
+     "at": 1794888892.664248,
+     "by": "p-priya",
+     "what": "checked",
+     "text": ""
+    },
+    {
+     "at": 1795148092.664248,
+     "by": "p-priya",
+     "what": "sent",
+     "text": ""
+    },
+    {
+     "at": 1795407292.664248,
+     "by": "p-priya",
+     "what": "fixed",
+     "text": ""
+    },
+    {
+     "at": 1795666492.664248,
+     "by": "auto",
+     "what": "closed",
+     "text": ""
+    }
+   ]
+  }
+ ],
+ "posts": [
+  {
+   "id": "n1",
+   "kind": "notice",
+   "title": "Water supply off on Tuesday",
+   "text": "Sample notice: supply is expected to be off from 10 am to 2 pm for repair work.",
+   "scope": "area",
+   "target": "",
+   "date": "2026-12-01",
+   "time": "",
+   "at": null,
+   "by": "p-priya",
+   "created": 1796001292.664248
+  },
+  {
+   "id": "n2",
+   "kind": "event",
+   "title": "Beach clean-up on Sunday",
+   "text": "Bring gloves. Bags will be provided.",
+   "scope": "group",
+   "target": "beach",
+   "date": "2026-12-06",
+   "time": "07:00",
+   "at": [
+    12.9804,
+    80.26765
+   ],
+   "by": "p-joseph",
+   "created": 1795925692.664248
+  },
+  {
+   "id": "n3",
+   "kind": "event",
+   "title": "Street meeting on Saturday",
+   "text": "A short meeting about street lighting and drains.",
+   "scope": "street",
+   "target": "s3",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "at": null,
+   "by": "p-arun",
+   "created": 1795839292.664248
+  },
+  {
+   "id": "n4",
+   "kind": "event",
+   "title": "Seed sharing morning",
+   "text": "Bring seeds or cuttings to swap.",
+   "scope": "group",
+   "target": "garden",
+   "date": "2026-12-13",
+   "time": "09:00",
+   "at": [
+    12.9829,
+    80.26428
+   ],
+   "by": "p-anita",
+   "created": 1795666492.664248
+  },
+  {
+   "id": "n5",
+   "kind": "notice",
+   "title": "Segregate wet and dry waste",
+   "text": "Please hand over wet and dry waste separately.",
+   "scope": "area",
+   "target": "",
+   "date": "",
+   "time": "",
+   "at": null,
+   "by": "p-priya",
+   "created": 1795493692.664248
+  },
+  {
+   "id": "n6",
+   "kind": "event",
+   "title": "Nature walk",
+   "text": "Sample event. A slow walk to look at trees and birds.",
+   "scope": "group",
+   "target": "nature",
+   "date": "2026-11-30",
+   "time": "17:30",
+   "at": [
+    12.9806,
+    80.266
+   ],
+   "by": "p-meena",
+   "created": 1795994092.664248
+  }
+ ],
+ "providers": [
+  {
+   "id": "sp1",
+   "trade": "Plumber",
+   "name": "Sample Plumbing Works",
+   "phone": "0000000101",
+   "note": "Leaks and motor repair",
+   "status": "listed",
+   "by": "p-karthik",
+   "recommended": [
+    "p-karthik",
+    "p-arun",
+    "p-sneha"
+   ],
+   "confirmed_by": "p-arun"
+  },
+  {
+   "id": "sp2",
+   "trade": "Electrician",
+   "name": "Sample Electricals",
+   "phone": "0000000102",
+   "note": "Wiring and fans",
+   "status": "listed",
+   "by": "p-priya",
+   "recommended": [
+    "p-priya",
+    "p-mohan"
+   ],
+   "confirmed_by": "p-priya"
+  },
+  {
+   "id": "sp3",
+   "trade": "Carpenter",
+   "name": "Sample Carpentry",
+   "phone": "0000000103",
+   "note": "Doors and shelves",
+   "status": "waiting",
+   "by": "p-karthik",
+   "recommended": [
+    "p-karthik"
+   ],
+   "confirmed_by": null
+  }
+ ],
+ "records": [
+  {
+   "id": "r1",
+   "kind": "meeting",
+   "title": "Sample residents' meeting",
+   "date": "2026-11-22",
+   "text": "Topics: onboarding, how problems get reported, and a shared notice board.",
+   "by": "p-priya"
+  },
+  {
+   "id": "r2",
+   "kind": "decision",
+   "title": "Sample decision: try one reporting route",
+   "date": "2026-11-22",
+   "text": "Street volunteers to follow up local problems and note complaint numbers.",
+   "by": "p-priya"
+  },
+  {
+   "id": "r3",
+   "kind": "initiative",
+   "title": "Sample initiative: monthly beach clean-up",
+   "date": "2026-10-21",
+   "text": "Led by the Beach Cleaning group.",
+   "by": "p-priya"
+  }
+ ],
+ "tags": {
+  "osm-bapalal-bhavan": {
+   "type": "landmark",
+   "name": "Bapalal Bhavan",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.98293,
+    80.26346
+   ],
+   "see": "everyone",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-metrowater": {
+   "type": "landmark",
+   "name": "Metrowater",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.9832,
+    80.26326
+   ],
+   "see": "everyone",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-water-tank": {
+   "type": "landmark",
+   "name": "Water tank",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.98349,
+    80.26382
+   ],
+   "see": "everyone",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-sri-krishna-balarama-temple": {
+   "type": "landmark",
+   "name": "Sri Krishna Balarama Temple",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.98178,
+    80.2672
+   ],
+   "see": "everyone",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-vembaliamman-koil": {
+   "type": "landmark",
+   "name": "Vembaliamman Koil",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.9834,
+    80.26795
+   ],
+   "see": "everyone",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-thiruvanmiyur-corporation-school": {
+   "type": "landmark",
+   "name": "Thiruvanmiyur Corporation School",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.9818,
+    80.261
+   ],
+   "see": "everyone",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-police-building": {
+   "type": "landmark",
+   "name": "Police building",
+   "note": "The map file gives no name for this police building. Please check it.",
+   "geom": "point",
+   "at": [
+    12.98459,
+    80.26113
+   ],
+   "see": "everyone",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-valmiki-nagar-beach": {
+   "type": "landmark",
+   "name": "Valmiki Nagar Beach",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.9804,
+    80.26765
+   ],
+   "see": "everyone",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-singapore-shoppe": {
+   "type": "shop",
+   "name": "Singapore Shoppe",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.982849,
+    80.26188
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-vethathiri-maharishi-siddha-clinic": {
+   "type": "health",
+   "name": "Vethathiri Maharishi Siddha Clinic",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.981589,
+    80.264321
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-sri-sai-homoeo-clinic": {
+   "type": "health",
+   "name": "Sri Sai Homoeo Clinic",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.982038,
+    80.261741
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-tharu-clinic": {
+   "type": "health",
+   "name": "Tharu Clinic",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.981277,
+    80.263873
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-new-stylo-saloon": {
+   "type": "shop",
+   "name": "new stylo saloon",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.984542,
+    80.261441
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-friends-snacks": {
+   "type": "shop",
+   "name": "friends snacks",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.984537,
+    80.26165
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-magheshwari-oil-store": {
+   "type": "shop",
+   "name": "Magheshwari Oil Store",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.984567,
+    80.261744
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-lingeshwar-gift-stationary-shop": {
+   "type": "shop",
+   "name": "Lingeshwar Gift & Stationary Shop",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.984915,
+    80.261452
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-andoor-cottage": {
+   "type": "apartment",
+   "name": "Andoor Cottage",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.979001,
+    80.266739
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-ceebros": {
+   "type": "apartment",
+   "name": "Ceebros",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.978252,
+    80.266489
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-century-anchorage": {
+   "type": "apartment",
+   "name": "Century Anchorage",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.979349,
+    80.264288
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-coral-samudra": {
+   "type": "apartment",
+   "name": "Coral Samudra",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.981589,
+    80.264785
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-laxmima-apartments": {
+   "type": "apartment",
+   "name": "Laxmima Apartments",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.979191,
+    80.264713
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-premier-grihalakshmi": {
+   "type": "apartment",
+   "name": "Premier Grihalakshmi",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.979495,
+    80.263844
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-sea-view-apartments": {
+   "type": "apartment",
+   "name": "Sea View Apartments",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.982643,
+    80.26579
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-sri-aditya-apartments": {
+   "type": "apartment",
+   "name": "Sri Aditya Apartments",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.979161,
+    80.266092
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "osm-waves-apartment": {
+   "type": "apartment",
+   "name": "Waves Apartment",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.981019,
+    80.266399
+   ],
+   "see": "members",
+   "status": "shown",
+   "source": "openstreetmap",
+   "by": null,
+   "created": 1793420092.664248
+  },
+  "m1": {
+   "type": "memory",
+   "name": "The old well behind 2nd Seaward Road",
+   "note": "Sample memory, written for this demonstration.",
+   "geom": "point",
+   "at": [
+    12.98178,
+    80.2634
+   ],
+   "see": "members",
+   "status": "shown",
+   "by": "p-lakshmi",
+   "created": 1796004892.664248,
+   "year": "1985"
+  },
+  "m2": {
+   "type": "memory",
+   "name": "Where the evening cricket used to be",
+   "note": "Sample memory waiting to be checked.",
+   "geom": "point",
+   "at": [
+    12.98003,
+    80.2642
+   ],
+   "see": "members",
+   "status": "waiting",
+   "by": "p-karthik",
+   "created": 1795994092.664248
+  },
+  "w1": {
+   "type": "bird",
+   "name": "Spotted owlet in the rain tree",
+   "note": "Sample sighting waiting for the Nature Group volunteer.",
+   "geom": "point",
+   "at": [
+    12.98214,
+    80.26512
+   ],
+   "see": "members",
+   "status": "waiting",
+   "by": "p-sneha",
+   "created": 1795986892.664248
+  },
+  "w2": {
+   "type": "animal",
+   "name": "Palm squirrels in the neem",
+   "note": "Sample sighting.",
+   "geom": "point",
+   "at": [
+    12.98124,
+    80.26428
+   ],
+   "see": "members",
+   "status": "shown",
+   "by": "p-meena",
+   "created": 1795666492.664248
+  },
+  "a1": {
+   "type": "apartment",
+   "name": "Sample Apartments C",
+   "note": "Sample marker, not a real building.",
+   "geom": "point",
+   "at": [
+    12.98205,
+    80.26306
+   ],
+   "see": "members",
+   "status": "shown",
+   "by": "p-priya",
+   "created": 1795234492.664248
+  },
+  "a2": {
+   "type": "apartment",
+   "name": "Sample Apartments D",
+   "note": "Sample marker, not a real building.",
+   "geom": "point",
+   "at": [
+    12.98138,
+    80.26279
+   ],
+   "see": "members",
+   "status": "shown",
+   "by": "p-priya",
+   "created": 1795234492.664248
+  },
+  "a3": {
+   "type": "apartment",
+   "name": "Sample Apartments E",
+   "note": "Sample marker, not a real building.",
+   "geom": "point",
+   "at": [
+    12.98098,
+    80.26408
+   ],
+   "see": "members",
+   "status": "shown",
+   "by": "p-priya",
+   "created": 1795234492.664248
+  },
+  "t1": {
+   "type": "tree",
+   "name": "Neem by the corner",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.98133,
+    80.26412
+   ],
+   "see": "members",
+   "status": "shown",
+   "by": "p-meena",
+   "created": 1795752892.664248
+  },
+  "t2": {
+   "type": "tree",
+   "name": "Rain tree",
+   "note": "",
+   "geom": "point",
+   "at": [
+    12.98218,
+    80.2652
+   ],
+   "see": "members",
+   "status": "shown",
+   "by": "p-meena",
+   "created": 1795580092.664248
+  },
+  "t3": {
+   "type": "tree",
+   "name": "Sample flowering tree",
+   "note": "Sample tree, shown in bloom.",
+   "geom": "point",
+   "at": [
+    12.98168,
+    80.26565
+   ],
+   "see": "members",
+   "status": "shown",
+   "by": "p-meena",
+   "created": 1795839292.664248,
+   "bloom_until": "2026-12-18"
+  },
+  "u1": {
+   "type": "turtle",
+   "name": "Sample turtle nest",
+   "note": "Not a real location. Shown only to the Nature Group, its volunteer and admins.",
+   "geom": "point",
+   "at": [
+    12.9796,
+    80.268
+   ],
+   "see": "nature",
+   "status": "shown",
+   "by": "p-meena",
+   "created": 1795839292.664248
+  }
+ },
+ "log": [
+  {
+   "id": "l1",
+   "at": 1792556092.664248,
+   "area": "roles",
+   "what": "role_added",
+   "actor": "p-priya",
+   "subject": "p-arun",
+   "data": {
+    "kind": "street",
+    "target": "s3"
+   }
+  },
+  {
+   "id": "l2",
+   "at": 1792728892.664248,
+   "area": "roles",
+   "what": "role_added",
+   "actor": "p-priya",
+   "subject": "p-meena",
+   "data": {
+    "kind": "group",
+    "target": "nature"
+   }
+  },
+  {
+   "id": "l3",
+   "at": 1795320892.664248,
+   "area": "issues",
+   "what": "issue_closed",
+   "actor": "auto",
+   "subject": null,
+   "data": {
+    "title": "Pothole near the junction",
+    "street": "bk"
+   }
+  },
+  {
+   "id": "l4",
+   "at": 1795580092.664248,
+   "area": "map",
+   "what": "tag_added",
+   "actor": "p-meena",
+   "subject": null,
+   "data": {
+    "title": "Rain tree"
+   }
+  },
+  {
+   "id": "l5",
+   "at": 1795752892.664248,
+   "area": "community",
+   "what": "provider_confirmed",
+   "actor": "p-arun",
+   "subject": null,
+   "data": {
+    "title": "Sample Plumbing Works"
+   }
+  },
+  {
+   "id": "l6",
+   "at": 1795839292.664248,
+   "area": "members",
+   "what": "street_changed",
+   "actor": "p-karthik",
+   "subject": "p-karthik",
+   "data": {
+    "old": "s1",
+    "new": "s3"
+   }
+  },
+  {
+   "id": "l7",
+   "at": 1795911292.664248,
+   "area": "members",
+   "what": "member_approved",
+   "actor": "p-priya",
+   "subject": "p-mohan",
+   "data": {
+    "street": "s4"
+   }
+  },
+  {
+   "id": "l8",
+   "at": 1795925692.664248,
+   "area": "members",
+   "what": "wa_added",
+   "actor": "p-priya",
+   "subject": "p-arun",
+   "data": {}
+  },
+  {
+   "id": "l9",
+   "at": 1795994092.664248,
+   "area": "members",
+   "what": "account_deleted",
+   "actor": "p-gone",
+   "subject": "p-gone",
+   "data": {
+    "n": 2
+   }
+  },
+  {
+   "id": "l-auto-i6-1797682606",
+   "at": 1797682606.632496,
+   "area": "issues",
+   "what": "issue_closed",
+   "actor": "auto",
+   "subject": null,
+   "data": {
+    "title": "Water leaking on the road",
+    "street": "s4"
+   }
+  }
+ ]
+}
